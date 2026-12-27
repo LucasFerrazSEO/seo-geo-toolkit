@@ -45,8 +45,8 @@ def need(module: str):
     try:
         return import_module(module)
     except ImportError:
-        raise ToolkitError('this check needs the optional packages: '
-                           'pip install "seo-geo-toolkit[html]"') from None
+        raise ToolkitError('this check needs the optional packages: pip install "seo-geo-toolkit[html] @ '
+                           'git+https://github.com/LucasFerrazSEO/seo-geo-toolkit"') from None
 
 
 def column_key(name: str) -> str:

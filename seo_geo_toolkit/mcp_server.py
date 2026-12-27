@@ -27,7 +27,7 @@ META = "io.modelcontextprotocol/"
 SERVER_INFO = {"name": "seo-geo-toolkit", "title": "SEO and GEO toolkit", "version": __version__,
                "websiteUrl": "https://github.com/LucasFerrazSEO/seo-geo-toolkit"}
 MAX_MESSAGE = 1_000_000
-MAX_RESULT = 60_000  # characters: a longer answer would fill the context of the model
+MAX_RESULT = 48_000  # characters: some clients move an answer above 50,000 to a file
 MAX_CALLS = 4  # tool calls running at the same time; the others wait
 MAX_WAITING = 32
 LIST_TTL_MS = 3_600_000
