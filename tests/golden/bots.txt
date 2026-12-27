@@ -1,0 +1,60 @@
+=== ai-bots-check: robots.txt (tested path: /) ===
+
+-- AI SEARCH --
+  OAI-SearchBot            ChatGPT Search                   allowed (User-agent: * block)
+  ChatGPT-User             ChatGPT browsing                 allowed (User-agent: * block)
+  Claude-SearchBot         Claude.ai (search)               allowed (User-agent: * block)
+  Claude-User              Claude browsing                  allowed (User-agent: * block)
+  PerplexityBot            Perplexity (indexing)            allowed (User-agent: * block)
+  Perplexity-User          Perplexity browsing              allowed (User-agent: * block)
+  Applebot                 Siri and Apple search            allowed (User-agent: * block)
+  Bingbot                  Bing and Copilot                 allowed (User-agent: * block)
+  DuckAssistBot            DuckAssist                       allowed (User-agent: * block)
+  GrokBot                  Grok                             allowed (User-agent: * block) [no official page]
+  Grok-DeepSearch          Grok DeepSearch                  allowed (User-agent: * block) [no official page]
+  YouBot                   You.com AI Search                allowed (User-agent: * block)
+  LinerBot                 Liner AI                         allowed (User-agent: * block) [no official page]
+  LinkupBot                Linkup                           allowed (User-agent: * block)
+  BraveBot                 Brave Search and Leo AI          allowed (User-agent: * block) [no official page]
+  ExaBot                   Exa.ai (retrieval for agents)    allowed (User-agent: * block) [no official page]
+  YandexBot                Yandex                           allowed (User-agent: * block)
+  Baiduspider              Baidu                            allowed (User-agent: * block)
+  Yeti                     Naver                            allowed (User-agent: * block)
+  meta-externalfetcher     User-requested link fetch        allowed (User-agent: * block)
+  MistralAI-User           Mistral browsing                 allowed (User-agent: * block)
+  Claude-Agent             Claude hosted browser            allowed (User-agent: * block)
+  Google-Agent             User-requested browsing agents   allowed (User-agent: * block)
+  Google-GeminiNotebook    Gemini Notebook                  allowed (User-agent: * block)
+  Google-NotebookLM        NotebookLM (old name)            allowed (User-agent: * block)
+  Linkup-User              On-demand page fetch             allowed (User-agent: * block)
+  ExaSearchBot             Exa.ai (indexing)                allowed (User-agent: * block)
+  ExaUser                  On-demand page fetch             allowed (User-agent: * block)
+  YandexAdditional         Yandex AI answers                allowed (User-agent: * block)
+  Amzn-SearchBot           Amazon search (Alexa)            allowed (User-agent: * block)
+  Amzn-User                User-requested actions           allowed (User-agent: * block)
+  meta-webindexer          Meta AI search                   allowed (User-agent: * block)
+  MistralAI-Index          Mistral indexing                 allowed (User-agent: * block)
+
+-- TRAINING AND COLLECTION --
+  Google-Extended          Gemini training and grounding    allowed (User-agent: * block) [robots.txt only, never visits]
+  Applebot-Extended        Apple Intelligence training      allowed (User-agent: * block) [robots.txt only, never visits]
+  GPTBot                   Training data collection         BLOCKED (own block (GPTBot))
+  ClaudeBot                Training data collection         allowed (User-agent: * block)
+  anthropic-ai             General crawler                  allowed (User-agent: * block) [no official page]
+  CCBot                    Open dataset                     allowed (User-agent: * block)
+  Amazonbot                General collection               allowed (User-agent: * block)
+  meta-externalagent       Meta training and products       allowed (User-agent: * block)
+  FacebookBot              Facebook                         allowed (User-agent: * block) [no official page]
+  cohere-ai                General collection               allowed (User-agent: * block) [no official page]
+  Bytespider               TikTok and ByteDance products    allowed (User-agent: * block) [no official page]
+  AI2Bot                   Open models                      allowed (User-agent: * block)
+  PetalBot                 PetalSearch                      allowed (User-agent: * block) [no official page]
+  QwenBot                  Qwen                             allowed (User-agent: * block) [no official page]
+  DeepSeekBot              Training data collection         allowed (User-agent: * block) [no official page]
+  xAI-Bot                  Training data collection         allowed (User-agent: * block) [no official page]
+  MistralAI-Training       Training data collection         allowed (User-agent: * block)
+
+-- OTHER PURPOSE --
+  Google-CloudVertexBot    Vertex AI (requested by site owner) allowed (User-agent: * block)
+  OAI-AdsBot               Ad validation                    allowed (User-agent: * block)
+  meta-externalads         Advertising                      allowed (User-agent: * block)

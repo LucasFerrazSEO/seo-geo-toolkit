@@ -1,0 +1,12 @@
+# All AI platforms (condition: Session source, matches regex)
+^(.*\.)?(bard\.google\.com|chat\.deepseek\.com|chat\.mistral\.ai|chat\.openai\.com|chatgpt\.com|claude\.ai|copilot\.microsoft\.com|edgeservices\.bing\.com|gemini\.google\.com|grok\.com|meta\.ai|perplexity\.ai|phind\.com|poe\.com|x\.ai|you\.com)$
+
+# Per platform
+chatgpt: ^(.*\.)?(chat\.openai\.com|chatgpt\.com)$
+perplexity: ^(.*\.)?(perplexity\.ai)$
+gemini: ^(.*\.)?(bard\.google\.com|gemini\.google\.com)$
+claude: ^(.*\.)?(claude\.ai)$
+copilot: ^(.*\.)?(copilot\.microsoft\.com|edgeservices\.bing\.com)$
+other-ai: ^(.*\.)?(chat\.deepseek\.com|chat\.mistral\.ai|grok\.com|meta\.ai|phind\.com|poe\.com|x\.ai|you\.com)$
+
+# Not in the regex (they depend on the referrer path, which the source does not carry): kagi.com/assistant

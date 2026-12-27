@@ -1,0 +1,6 @@
+=== llms-txt-lint: text-pt.md ===
+OK 1 | WARNING 2
+
+  ok       title H1 present on the first line
+  WARNING  no summary blockquote ("> ...") right after the H1
+  WARNING  no H2 section found ("## Section name")

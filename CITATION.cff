@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "SEO and GEO toolkit"
+abstract: "SEO and Generative Engine Optimization (GEO) toolkit: 19 checks for pages, sites, server logs and exports (citability lint, AI crawler access, llms.txt, JSON-LD graph, sameAs, cannibalization, internal links, sitemaps, duplicates, AI traffic) in one command line and a read-only MCP server for AI agents. Python, MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/seo-geo-toolkit"
+url: "https://lucasferraz.com"
+keywords:
+  - seo
+  - generative-engine-optimization
+  - geo
+  - mcp-server
+  - ai-search
+  - technical-seo
+  - json-ld
+  - llms-txt
+  - cannibalization
+  - python

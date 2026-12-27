@@ -1,0 +1,8 @@
+=== llms-txt-lint: llms.txt ===
+OK 3 | WARNING 0
+
+  ok       title H1 present on the first line
+  ok       summary blockquote present right after the title
+  ok       1 H2 section(s) found
+
+  Structure matches the expected format.

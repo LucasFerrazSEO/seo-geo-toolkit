@@ -1,0 +1,11 @@
+=== citability-lint: text-pt.md ===
+6 paragraph(s) | OK 0 | WARNING 6
+
+  WARNING  paragraph 1: 1 words (below 40)
+  WARNING  paragraph 2: 15 words (below 40)
+  WARNING  paragraph 3: 16 words (below 40)
+  WARNING  paragraph 4: 12 words (below 40)
+  WARNING  paragraph 5: 13 words (below 40)
+  WARNING  paragraph 6: 6 words (below 40)
+
+(Mechanical check. Human reading and real evidence are still up to you.)

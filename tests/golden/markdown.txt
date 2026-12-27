@@ -1,0 +1,11 @@
+# Example page
+
+## What Example does
+
+Example builds websites for small companies. This paragraph exists so the offline checks have something to read during the tests of the plugin, and it carries no real data about any company or any result.
+
+## FAQ
+
+### What does Example do?
+
+Example builds websites.

@@ -1,0 +1,5 @@
+=== faq-schema-parity-check: bad-page.html ===
+visible: 1 | in schema: 1
+
+  WARNING  visible on the page, missing from the FAQPage: "Pergunta só na página?"
+  WARNING  in the FAQPage, missing from the visible page: "Pergunta só no schema?"

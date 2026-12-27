@@ -1,0 +1,9 @@
+=== heading-structure-lint: page.html ===
+4 heading(s) | WARNING 0
+
+  H1  Example page
+  H2  What Example does
+  H2  FAQ
+  H3  What does Example do?
+
+  No warning in the hierarchy.

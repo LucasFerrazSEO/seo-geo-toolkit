@@ -1,0 +1,26 @@
+=== ai-readiness-check: SITE ===
+Readiness score: 37/100 (low band) | HTTP of the home page: 200
+
+Scored checks [weight]:
+  PARTIAL [25] llms.txt (graded by quality): /llms.txt with 108 bytes, but without a mention of the brand "Example page".
+  PARTIAL [30] robots.txt and AI bots: No AI search bot named; access depends on the generic rule. Blocked with no effect on the score (training, other purpose or agent with no official page): gptbot.
+  FAIL    [25] Entity schema on the home page: Entity node with 1 of 5 fields. Missing: url, logo/image, sameAs, address/telephone.
+  FAIL    [ 5] Meta description of the home page: No meta description (or under 20 characters).
+  PARTIAL [15] Declared signal for AI agents: No link rel="alternate" text/plain, meta ai-* or link rel="mcp" on the home page.
+  PASS    [ 3] Visible FAQ x FAQPage parity: All 1 FAQPage question(s) appear in the visible text.
+
+Advanced block (informative, not scored):
+  FAIL    Sitemap declared in robots.txt: No Sitemap: line in robots.txt.
+  PARTIAL Content Signals in robots.txt: No Content-Signal directive.
+  PARTIAL sameAs in JSON-LD: No node with sameAs.
+  PASS    Schema beyond the entity: Types found: faqpage.
+  PARTIAL llms-full.txt referenced in llms.txt: llms.txt does not mention llms-full.txt.
+  PARTIAL MCP Server Card (/.well-known/mcp/server-card.json): Not found as JSON (HTTP 404).
+  PARTIAL Agent catalog (/.well-known/ai-catalog.json): Not found as JSON (HTTP 404).
+  PARTIAL Markdown by negotiation (Accept: text/markdown): Content-Type returned: text/html; charset=utf-8 (expected text/markdown).
+  PARTIAL /md/ route in text: HTTP 404, text/html (expected 2xx in text/markdown or text/plain).
+  PASS    Response to GPTBot (OpenAI): HTTP 200 for this User-Agent.
+  PASS    Response to ClaudeBot (Anthropic): HTTP 200 for this User-Agent.
+  PASS    Response to PerplexityBot (Perplexity): HTTP 200 for this User-Agent.
+
+(A technical readiness index of its own. It does not predict citation by any AI.)

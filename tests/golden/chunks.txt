@@ -1,0 +1,6 @@
+=== chunk-boundary-lint: page.html ===
+3 section(s) | OK 2 | WARNING 1
+
+  WARNING  "FAQ": section with no paragraph (only list/table/image?)
+
+(Mechanical check of the chunk boundary. Human reading is still needed.)

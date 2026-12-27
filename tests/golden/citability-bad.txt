@@ -1,0 +1,11 @@
+=== citability-lint: bad-page.html ===
+3 paragraph(s) | OK 0 | WARNING 6
+
+  WARNING  paragraph 1: 12 words (below 40)
+  WARNING  paragraph 1: opens with a vague pronoun ("isso"), name the entity
+  WARNING  paragraph 1: filler/cliché found: em resumo, é importante notar
+  WARNING  paragraph 1: numeric data with no source in the same paragraph
+  WARNING  paragraph 2: 8 words (below 40)
+  WARNING  paragraph 3: 2 words (below 40)
+
+(Mechanical check. Human reading and real evidence are still up to you.)

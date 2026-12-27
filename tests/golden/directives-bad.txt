@@ -1,0 +1,6 @@
+=== anti-citation-directives-check: bad-page.html ===
+  WARNING  <meta name="robots">: directive "noarchive" (blocks citation/snippet of the whole document)
+  WARNING  <meta name="robots">: "max-snippet:0" (removes any quotable passage)
+  WARNING  1 element(s) with the data-nosnippet attribute in the body
+
+(Presence of the directive, not confirmation that every AI provider respects it.)

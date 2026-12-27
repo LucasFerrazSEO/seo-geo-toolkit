@@ -1,0 +1,5 @@
+=== og-image-check: SITE/ ===
+
+Image: SITE/cover.png
+Dimensions: 1200x630px
+ok  width >= 1200px

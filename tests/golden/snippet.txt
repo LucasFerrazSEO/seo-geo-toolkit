@@ -1,0 +1,6 @@
+=== snippet-pixel-measure (desktop) ===
+
+Title: 7 characters | ~78px in Arial 20px of ~600px (13%) | within the limit
+Meta description: 11 characters | ~70px in Arial 14px of ~920px (8%) | within the limit
+
+(Estimate from Arial metrics; see LIMITATIONS at the top of the script before treating it as an exact value.)

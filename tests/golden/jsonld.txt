@@ -1,0 +1,6 @@
+ok  page.html: 3 node(s), 2 reference(s)
+
+=== jsonld-graph-check: 1 graph(s) in 1 file(s) ===
+ERRORS 0 | WARNINGS 1
+
+  WARNING [page.html] FAQPage https://example.com/#faq has no hasPart/mainEntity pointing to questions

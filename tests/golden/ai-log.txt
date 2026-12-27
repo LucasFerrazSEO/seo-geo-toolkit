@@ -1,0 +1,10 @@
+=== ai-crawler-log-parser: access.log ===
+3 line(s) read, 0 not in the combined log format
+
+-- TRAINING AND COLLECTION --
+  GPTBot                   Training data collection              1 hit(s)  27/Dec/2026:10:00:00 +0000 -> 27/Dec/2026:10:00:00 +0000
+      /blog/post-a/
+  ClaudeBot                Training data collection              1 hit(s)  27/Dec/2026:11:00:00 +0000 -> 27/Dec/2026:11:00:00 +0000
+      /services/
+
+(Proof that the bot read the page, not proof of citation in an AI answer.)

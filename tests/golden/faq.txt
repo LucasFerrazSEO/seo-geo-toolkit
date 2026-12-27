@@ -1,0 +1,4 @@
+=== faq-schema-parity-check: page.html ===
+visible: 1 | in schema: 1
+
+  Full parity: every visible question is in the schema, and vice versa.

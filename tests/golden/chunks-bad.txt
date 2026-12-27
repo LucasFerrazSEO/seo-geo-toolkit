@@ -1,0 +1,9 @@
+=== chunk-boundary-lint: bad-page.html ===
+4 section(s) | OK 0 | WARNING 4
+
+  WARNING  "Como funciona o serviço": 1st paragraph repeats no term of the heading (answer-first)
+  WARNING  "": 1st paragraph opens with the connective "além disso" (the section does not survive alone, out of context)
+  WARNING  "Perguntas frequentes": section with no paragraph (only list/table/image?)
+  WARNING  "Pergunta só na página?": 1st paragraph repeats no term of the heading (answer-first)
+
+(Mechanical check of the chunk boundary. Human reading is still needed.)

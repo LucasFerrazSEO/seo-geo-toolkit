@@ -1,0 +1,10 @@
+=== jsonld-graph-check: 1 graph(s) in 1 file(s) ===
+ERRORS 3 | WARNINGS 4
+
+  ERROR   [bad-page.html] duplicated @id: https://example.com/#alone
+  ERROR   [bad-page.html] node without @id (type Thing)
+  ERROR   [bad-page.html] dangling reference (points to a node that does not exist): https://example.com/#missing
+  WARNING [bad-page.html] possible orphan node: https://example.com/#webpage (type WebPage)
+  WARNING [bad-page.html] possible orphan node: https://example.com/#alone (type Person)
+  WARNING [bad-page.html] possible orphan node: https://example.com/#faq (type FAQPage)
+  WARNING [bad-page.html] FAQPage https://example.com/#faq has no hasPart/mainEntity pointing to questions

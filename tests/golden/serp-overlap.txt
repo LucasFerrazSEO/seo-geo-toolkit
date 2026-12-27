@@ -1,0 +1,14 @@
+search-a: 10 organic URLs
+search-b: 10 organic URLs
+search-c: 10 organic URLs
+
+search-a x search-b: 5/10 shared -> SAME GROUP (one page can serve both)
+  = site1.example.com/pagina
+  = site2.example.com/pagina
+  = site3.example.com/pagina
+  = site4.example.com/pagina
+  = site5.example.com/pagina
+
+search-a x search-c: 0/10 shared -> SEPARATE GROUPS (different pages)
+
+search-b x search-c: 0/10 shared -> SEPARATE GROUPS (different pages)

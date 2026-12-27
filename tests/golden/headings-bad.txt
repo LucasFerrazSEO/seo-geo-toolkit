@@ -1,0 +1,14 @@
+=== heading-structure-lint: bad-page.html ===
+7 heading(s) | WARNING 3
+
+  H1  Página de teste
+  H1  Segundo título
+  H2  Como funciona o serviço
+  H4  Nível pulado
+  H3
+  H2  Perguntas frequentes
+  H3  Pergunta só na página?
+
+  WARNING  2 H1 found (exactly 1 expected)
+  WARNING  skipped level: H2 -> H4 ("Nível pulado") with no heading in between
+  WARNING  heading H3 empty (no text)

@@ -1,0 +1,32 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Without the optional packages
+        run: |
+          pip install .
+          python -m unittest discover -s tests
+      - name: With the optional packages
+        run: |
+          pip install ".[html]"
+          python -m unittest discover -s tests
+      - name: The installed command, outside the repository
+        working-directory: ${{ runner.temp }}
+        run: |
+          seo-geo-toolkit --version
+          seo-geo-toolkit bots "$GITHUB_WORKSPACE/tests/fixtures/robots.txt"
+          python "$GITHUB_WORKSPACE/tests/smoke_mcp.py" "$GITHUB_WORKSPACE/tests/fixtures"

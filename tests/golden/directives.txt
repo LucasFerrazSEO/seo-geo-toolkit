@@ -1,0 +1,2 @@
+=== anti-citation-directives-check: page.html ===
+No anti-citation directive found.

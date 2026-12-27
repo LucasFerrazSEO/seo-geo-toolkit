@@ -1,0 +1,7 @@
+# Example
+
+> Example site used by the tests.
+
+## Docs
+
+- [Guide](https://example.com/guide.md): how it works

@@ -1,0 +1,49 @@
+=== gsc-cannibalization-finder: gsc.csv ===
+13 row(s) read, 6 distinct query(ies)
+Criterion: 2+ URLs with >= 10 impressions each | HIGH = 2nd URL >= 20% of impressions and position gap < 10
+5 split query(ies) | HIGH 3 | MEDIUM 1 | LOW 1 | 6 pair(s) of URLs
+
+  HIGH    "criação de sites"  3 URLs, 2,618 impr., 2nd URL with 42.8%, position gap 2.2
+            56.5% impr.  27.9% clicks  pos.   9.4  https://example.com/
+            42.8% impr.  72.1% clicks  pos.   7.2  https://example.com/servicos/criacao-de-sites/
+             0.7% impr.   0.0% clicks  pos.  38.5  https://example.com/blog/quanto-custa-um-site/
+  HIGH    "agência de seo em curitiba"  2 URLs, 790 impr., 2nd URL with 48.1%, position gap 1.6
+            51.9% impr.  56.2% clicks  pos.   8.3  https://example.com/
+            48.1% impr.  43.8% clicks  pos.   9.9  https://example.com/regioes/curitiba/
+  HIGH    "example seo"  2 URLs, 430 impr., 2nd URL with 27.9%, position gap 1.6
+            72.1% impr.  90.2% clicks  pos.   1.2  https://example.com/
+            27.9% impr.   9.8% clicks  pos.   2.8  https://example.com/sobre/
+  MEDIUM  "consultoria de seo"  2 URLs, 1,040 impr., 2nd URL with 13.5%, position gap 5.9
+            86.5% impr.  88.0% clicks  pos.   6.1  https://example.com/servicos/consultoria-de-seo/
+            13.5% impr.  12.0% clicks  pos.  12.0  https://example.com/
+  LOW     "quanto custa um site"  2 URLs, 2,145 impr., 2nd URL with 4.4%, position gap 11.4
+            95.6% impr.  95.2% clicks  pos.   4.2  https://example.com/blog/quanto-custa-um-site/
+             4.4% impr.   4.8% clicks  pos.  15.6  https://example.com/servicos/criacao-de-sites/
+
+-- URL PAIRS THAT SPLIT MOST QUERIES --
+  2 query(ies), 1 HIGH, 3,283 impr.
+      https://example.com/blog/quanto-custa-um-site/
+      https://example.com/servicos/criacao-de-sites/
+      e.g. criação de sites; quanto custa um site
+  1 query(ies), 1 HIGH, 2,600 impr.
+      https://example.com/
+      https://example.com/servicos/criacao-de-sites/
+      e.g. criação de sites
+  1 query(ies), 1 HIGH, 1,498 impr.
+      https://example.com/
+      https://example.com/blog/quanto-custa-um-site/
+      e.g. criação de sites
+  1 query(ies), 1 HIGH, 790 impr.
+      https://example.com/
+      https://example.com/regioes/curitiba/
+      e.g. agência de seo em curitiba
+  1 query(ies), 1 HIGH, 430 impr.
+      https://example.com/
+      https://example.com/sobre/
+      e.g. example seo
+  1 query(ies), 0 HIGH, 1,040 impr.
+      https://example.com/
+      https://example.com/servicos/consultoria-de-seo/
+      e.g. consultoria de seo
+
+(A split query is not always a problem: two URLs of the same site in the SERP can be a good sign. Human review decides.)
